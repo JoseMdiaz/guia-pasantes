@@ -31,6 +31,11 @@
                         <li>Menciona PHP y Laravel explícitamente.</li>
                         <li>Demuestra entusiasmo por aprender.</li>
                     </ul>
+                    <div class="file-upload">
+                        <label for="upload-letter" class="btn-secondary">Subir Carta (PDF)</label>
+                        <input type="file" id="upload-letter" accept=".pdf" hidden>
+                        <span id="letter-name" class="file-name">No se ha seleccionado archivo</span>
+                    </div>
                 </div>
                 <div class="card">
                     <h3>Curriculum Vitae</h3>
@@ -39,6 +44,11 @@
                         <li>Proyectos reales (aunque pequeños).</li>
                         <li>Habilidades técnicas destacadas.</li>
                     </ul>
+                    <div class="file-upload">
+                        <label for="upload-cv" class="btn-secondary">Subir CV (PDF)</label>
+                        <input type="file" id="upload-cv" accept=".pdf" hidden>
+                        <span id="cv-name" class="file-name">No se ha seleccionado archivo</span>
+                    </div>
                 </div>
             </div>
         </section>
@@ -67,6 +77,24 @@
                     <p>Interfaces reactivas y componentes modernos.</p>
                 </div>
             </div>
+            
+            <div class="resources-section">
+                <h3>Recursos Recomendados</h3>
+                <div class="resources-grid">
+                    <a href="https://laracasts.com/path" target="_blank" class="resource-card">
+                        <h4>Laracasts: Laravel Path</h4>
+                        <p>La "Netflix" para desarrolladores PHP y Laravel.</p>
+                    </a>
+                    <a href="https://vuejs.org/guide/introduction.html" target="_blank" class="resource-card">
+                        <h4>Vue.js: Guía Oficial</h4>
+                        <p>Domina el frontend reactivo desde la fuente.</p>
+                    </a>
+                    <a href="https://www.kritimyantra.com/laravel-postgre-sql-crud-tutorial-for-beginners/" target="_blank" class="resource-card">
+                        <h4>Kritimyantra: PostgreSQL & Laravel</h4>
+                        <p>Tutorial práctico de CRUD con PostgreSQL.</p>
+                    </a>
+                </div>
+            </div>
         </section>
 
         <section id="checklist" class="module">
@@ -90,10 +118,26 @@
                 </label>
             </div>
         </section>
+
+        <section id="motivation" class="module motivation-section">
+            <div class="motivation-content">
+                <h2>¿Por qué quieres unirte a nosotros?</h2>
+                <p>Cuéntanos qué te motivó a elegir nuestra empresa y por qué deberíamos seleccionarte.</p>
+                
+                <div class="gas-notice">
+                    <p><strong>Nota:</strong> Esta sección guarda tus archivos directamente en <strong>Google Drive</strong> mediante un proceso seguro.</p>
+                </div>
+
+                <textarea id="motivation-text" placeholder="Escribe aquí tu reseña o motivación..."></textarea>
+                <button id="submit-motivation" class="btn-primary">Enviar Postulación a Drive</button>
+                <p id="submission-msg" class="hidden">¡Gracias! Tu mensaje ha sido registrado.</p>
+            </div>
+        </section>
     </main>
 
     <footer>
         <p>&copy; 2026 Co-diseñado con Inteligencia Artificial Generativa.</p>
+        <p class="authors">Autores: Lcda. Gaubys López, Lcdo. José M.Diaz</p>
     </footer>
 
     <script src="script.js"></script>

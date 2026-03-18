@@ -225,8 +225,142 @@ body {
     transform: rotate(45deg);
 }
 
+/* File Upload Styles */
+.file-upload {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #E2E8F0;
+    color: var(--dark);
+    border: 2px dashed #CBD5E1;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #F1F5F9;
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.file-name {
+    font-size: 0.8rem;
+    color: #64748B;
+    font-style: italic;
+}
+
+/* Resources Section Styles */
+.resources-section {
+    margin-top: 60px;
+}
+
+.resources-section h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.resource-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s;
+    backdrop-filter: blur(5px);
+}
+
+.resource-card:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-5px);
+    border-color: var(--secondary);
+}
+
+.resource-card h4 {
+    color: var(--secondary);
+    margin-bottom: 10px;
+}
+
+.resource-card p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* Motivation Section Styles */
+.motivation-section {
+    background-color: #EEF2FF;
+}
+
+.motivation-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.motivation-content textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 20px;
+    border: 2px solid #E2E8F0;
+    border-radius: 15px;
+    margin: 30px 0;
+    font-family: inherit;
+    font-size: 1rem;
+    resize: vertical;
+    transition: border-color 0.3s;
+}
+
+.motivation-content textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.gas-notice {
+    background-color: #DBEAFE;
+    border-left: 4px solid var(--primary);
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    color: var(--primary);
+    text-align: left;
+}
+
+.hidden {
+    display: none;
+}
+
+#submission-msg {
+    margin-top: 20px;
+    color: var(--secondary);
+    font-weight: 600;
+}
+
+.authors {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #64748B;
+}
+
 footer {
     text-align: center;
-    padding: 40px;
+    padding: 60px;
     background-color: #F1F5F9;
 }
